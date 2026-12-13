@@ -3,8 +3,8 @@
 class CloudMonk:
 
 	def __init__(self):
-		self.work = CloudMonk("Cloud Native")
-		self.oss = Cloud("Consultant")
+		self.work = CloudMonk("Cloud Native Buddhist")
+		self.oss = Cloud("Former Monk, Now Upasaka")
 		self.home = USA("Pacific Mountain Northwest")
 
 	async def run(self, inputs: Union[Vegetables, Tea]) -> None:
@@ -17,10 +17,10 @@ class CloudMonk:
 
 - 🔭 I’m currently working on [NOTHING]
 
-- 🤔 I’m looking for help from [Buddhist Masters](https://DevopsCloud.io/doku.php?id=Buddhist_Masters) on [Enlightenment](https://DevopsCloud.io/doku.php?id=enlightenment).
-- 💬 Ask me about the [Buddha](https://DevopsCloud.io/doku.php?id=Buddha), [Buddhism](https://DevopsCloud.io/doku.php?id=Buddhism), [DevOps](https://DevopsCloud.io/doku.php?id=DevOps)-[GitOps](https://DevopsCloud.io/doku.php?id=GitOps), [Ayurvedic Medicine](https://DevopsCloud.io/doku.php?id=Ayurvedic_Medicine), [Permaculture Gardening](https://DevopsCloud.io/doku.php?id=Permaculture_Gardening)
+- 🤔 I’m looking for help from [Buddhist Masters](https://CloudMonk.io/doku.php?id=Buddhist_Masters) on [Enlightenment](https://CloudMonk.io/doku.php?id=enlightenment).
+- 💬 Ask me about the [Buddha](https://CloudMonk.io/doku.php?id=Buddha), [Buddhism](https://CloudMonk.io/doku.php?id=Buddhism), [Ayurvedic Medicine](https://CloudMonk.io/doku.php?id=Ayurvedic_Medicine), [Permaculture Gardening](https://CloudMonk.io/doku.php?id=Permaculture_Gardening)
 - 📫 How to reach me: https://CloudMonk.io
-- ⚡ Fun fact: I was a [Buddhist Monk](https://DevopsCloud.io/doku.php?id=Buddhist%Monk) in the HH [Dalai Lama](https://DevopsCloud.io/doku.php?id=Dalai_Lama) Tradition of [Nalanda Monastery](https://DevopsCloud.io/doku.php?id=Nalanda_Monastery) ([Tibetan Buddhism](https://DevopsCloud.io/doku.php?id=Tibetan_Buddhism))
+- ⚡ Fun fact: I was a [Buddhist Monk](https://CloudMonk.io/doku.php?id=Buddhist%Monk) in the HH [Dalai Lama](https://CloudMonk.io/doku.php?id=Dalai_Lama) Tradition of [Nalanda Monastery](https://CloudMonk.io/doku.php?id=Nalanda_Monastery) ([Tibetan Buddhism](https://CloudMonk.io/doku.php?id=Tibetan_Buddhism))
 
 ### :octopus: Octo-Ring
 
